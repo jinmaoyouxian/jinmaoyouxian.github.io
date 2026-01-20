@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>進貿</title>
+
+    <style>
+        /* 全局样式 */
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+            background-color: #f4f8fb; /* 淡蓝灰背景 */
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #5fa9e6, #7fc1f3);
+            color: #fff;
+            padding: 20px 40px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        /* 主体容器 */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            background: #ffffff;
+            display: flex;
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* 侧边栏 */
+        .sidebar {
+            width: 280px;
+            background-color: #eaf4fc; /* 淡蓝侧边 */
+            padding: 30px;
+            box-sizing: border-box;
+            border-right: 1px solid #d6e7f5;
+            text-align: center;
+        }
+
+        .photo img {
+            width: 100%;
+            max-width: 180px;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #cfe3f3;
+            background-color: #ffffff;
+        }
+
+        /* 内容区 */
+        .content {
+            flex: 1;
+            padding: 30px 40px;
+            box-sizing: border-box;
+        }
+
+        .content ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .content li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eef3f8;
+            font-size: 15px;
+        }
+
+        .content li strong {
+            display: inline-block;
+            width: 140px;
+            color: #2f78b7; /* 商务蓝 */
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #d6e7f5;
+            }
+
+            .content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to Our Company</h1>
+    </header>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="photo">
+                <img src="your-photo.jpg" alt="网站完善ing...">
+            </div>
+        </div>
+
+        <div class="content">
+            <ul>
+                <li><strong>Name:</strong> 進貿有限公司</li>
+                <li><strong>Phone Number:</strong> +1 2083666906</li>
+                <li><strong>Email Address:</strong> jinmaoyouxian@outlook.com</li>
+                <li><strong>Main Address:</strong> ROOM 8, BLOCK E, 16/F., WONG KING INDUSTRIAL BUILDING, 2-4 TAI YAU STREET, SAN PO KONG, KLN, HONG KONG</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
